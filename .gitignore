@@ -1,0 +1,40 @@
+# Build artifacts
+build/
+build*/
+cmake-build-*/
+out/
+bin/
+obj/
+
+# Generated files
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.pdb
+*.ilk
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Coverage
+*.gcno
+*.gcda
+coverage/
