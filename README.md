@@ -2,7 +2,7 @@
 
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C.svg?style=flat&logo=cplusplus&logoColor=white)](https://en.cppreference.com/w/cpp/17)
 [![CMake](https://img.shields.io/badge/build-CMake%20%E2%89%A53.15-064F8C.svg?style=flat&logo=cmake&logoColor=white)](https://cmake.org/)
-[![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF.svg?style=flat&logo=githubactions&logoColor=white)](.github/workflows/cpp-ci.yml)
+[![CI](https://github.com/1kookieh/mau-mau/actions/workflows/cpp-ci.yml/badge.svg)](https://github.com/1kookieh/mau-mau/actions/workflows/cpp-ci.yml)
 [![Testes](https://img.shields.io/badge/testes-passando-brightgreen.svg)](tests)
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green.svg)](LICENSE)
 [![Versão](https://img.shields.io/badge/vers%C3%A3o-v1.0.0-blue.svg)](CHANGELOG.md)
@@ -16,27 +16,32 @@ O projeto começou como exercício acadêmico (*Estrutura de Dados I*,
 PUC-GO — Prof. Alexandre Ribeiro) e foi reestruturado aqui como
 repositório de portfólio, com documentação completa, testes e CI.
 
+## Por que este projeto importa tecnicamente
+
+Para recrutadores e Tech Leads, este projeto demonstra fundamentos que aparecem em entrevistas técnicas: estruturas de dados, invariantes, simulação baseada em regras, separação entre headers e implementações, build com CMake e testes automatizados sem dependências pesadas.
+
 ---
 
 ## Sumário
 
 1. [Resumo do problema](#resumo-do-problema)
 2. [Objetivo](#objetivo)
-3. [Estruturas de dados](#estruturas-de-dados)
-4. [Regras do jogo](#regras-do-jogo)
-5. [Demonstração rápida](#demonstração-rápida)
-6. [Como compilar](#como-compilar)
-7. [Como executar](#como-executar)
-8. [Como rodar os testes](#como-rodar-os-testes)
-9. [Estrutura de pastas](#estrutura-de-pastas)
-10. [Arquitetura](#arquitetura)
-11. [Principais decisões técnicas](#principais-decisões-técnicas)
-12. [Complexidade](#complexidade)
-13. [O que o projeto demonstra](#o-que-o-projeto-demonstra)
-14. [O que aprendi](#o-que-aprendi)
-15. [Melhorias futuras](#melhorias-futuras)
-16. [Como contribuir](#como-contribuir)
-17. [Licença](#licença)
+3. [Por que este projeto importa tecnicamente](#por-que-este-projeto-importa-tecnicamente)
+4. [Estruturas de dados](#estruturas-de-dados)
+5. [Regras do jogo](#regras-do-jogo)
+6. [Demonstração rápida](#demonstração-rápida)
+7. [Como compilar](#como-compilar)
+8. [Como executar](#como-executar)
+9. [Como rodar os testes](#como-rodar-os-testes)
+10. [Estrutura de pastas](#estrutura-de-pastas)
+11. [Arquitetura](#arquitetura)
+12. [Principais decisões técnicas](#principais-decisões-técnicas)
+13. [Complexidade](#complexidade)
+14. [O que o projeto demonstra](#o-que-o-projeto-demonstra)
+15. [O que aprendi](#o-que-aprendi)
+16. [Melhorias futuras](#melhorias-futuras)
+17. [Como contribuir](#como-contribuir)
+18. [Licença](#licença)
 
 ---
 
@@ -107,6 +112,8 @@ Vencedor da partida 1: Jogador 2.
 Codificação da carta: dois caracteres. Valor `A..M` → 1..13
 (Ás, 2..10, Valete, Dama, Rei). Naipe `0..3` →
 paus, copas, espada, ouro.
+
+Veja também [docs/demo.md](docs/demo.md) para um roteiro curto de demonstração em entrevista.
 
 ## Como compilar
 
