@@ -16,6 +16,19 @@ O projeto começou como exercício acadêmico (*Estrutura de Dados I*,
 PUC-GO — Prof. Alexandre Ribeiro) e foi reestruturado aqui como
 repositório de portfólio, com documentação completa, testes e CI.
 
+## Resumo para recrutadores
+
+Este projeto demonstra fundamentos de programação que aparecem com frequência em entrevistas técnicas: estruturas de dados implementadas manualmente, modelagem orientada a objetos, simulação de regras, testes automatizados e build reprodutível com CMake.
+
+Pontos técnicos principais:
+
+- C++17 com separação entre headers e implementações;
+- pilha dinâmica própria, sem `std::stack`;
+- lista circular duplamente encadeada para controlar jogadores;
+- motor de jogo separado da entrada/saída;
+- testes unitários sem dependências externas;
+- CI com GitHub Actions.
+
 ## Por que este projeto importa tecnicamente
 
 Para recrutadores e Tech Leads, este projeto demonstra fundamentos que aparecem em entrevistas técnicas: estruturas de dados, invariantes, simulação baseada em regras, separação entre headers e implementações, build com CMake e testes automatizados sem dependências pesadas.
